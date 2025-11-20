@@ -1,9 +1,11 @@
-# Lambda-to-DynamoDB-with-SQS-S3
+# AWS ETL pipeline with SQS
 
 A fully serverless ETL pipeline that ingests stock CSV files from S3, sends S3 events through SQS, processes the CSV contents using an AWS Lambda function, and stores the rows in DynamoDB.  
 This project demonstrates an event-driven workflow: **S3 → SQS → Lambda → DynamoDB**.
 
 ---
+
+![Architecture Diagram](images/architecture.jpg)
 
 ## 🚀 Project Overview
 
